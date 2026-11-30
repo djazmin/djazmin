@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Djazmin
 
-<!--
-**djazmin/djazmin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Test Automation Engineer** focused on building reliable test suites and exploring how AI agents can improve software testing workflows.
 
-Here are some ideas to get you started:
+**What I work with**
+- Python, Pytest, Playwright
+- Page Object Model & scalable test architecture
+- CI/CD with GitHub Actions
+- AI-assisted testing workflows and AI agent collaboration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Featured project**
+- [qa-login-automation](https://github.com/djazmin/qa-login-automation) - Automated UI tests for a login flow using Playwright + Pytest, with CI integration and a Page Object Model architecture.
+
+**Currently learning / exploring**
+- Applying AI agents to test generation and code review
